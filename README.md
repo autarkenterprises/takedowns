@@ -407,3 +407,11 @@ Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; pr
 | # | Who | Audience | When | Platform | What happened |
 |---|-----|----------|------|----------|---------------|
 | 100 | **Odd Stuffing** | 2A/firearms blog and affiliated business Facebook pages | Jan–Feb 2026 (posted Feb 8, 2026) | Facebook/Meta | Facebook marked the Odd Stuffing page and the author's business page as no longer recommended after New Year notices that they 'didn't follow the rules.' The business page was tied to a December 2025 Gen 6 Glock post and a November 2018 Women on Target training-class firearms photo; appeals produced no human response. Ordinary lawful gun posts; no manufacturing tutorials, threats, or illegal sales. [oddstuffing.com](https://oddstuffing.com/archives/1429) ([archive](https://web.archive.org/web/20260512191740/https://oddstuffing.com/archives/1429)) |
+
+## Cloud Agent findings (2026-11-23)
+
+Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; prior batches unchanged).
+
+| # | Who | Audience | When | Platform | What happened |
+|---|-----|----------|------|----------|---------------|
+| 101 | **2A Cops (Matt Silvey)** | ~53K YouTube subs; ~3M channel views; cop-run gun-review channel | Jul 27, 2025 (video posted Jul 12, 2025) | YouTube | YouTube removed a Springfield Kuna malfunction-analysis video after initially marking it advertiser-safe, citing content that facilitates the sale of regulated goods. Silvey said the video sold nothing, named no sponsors, and used snap caps to show how to avoid inducing a malfunction; the appeal was denied within about two hours. He republished the video on Substack rather than re-upload it. Ordinary lawful review/safety content; no manufacturing tutorials, threats, or illegal sales. [2acops.substack.com](https://2acops.substack.com/p/youtube-is-run-by-anti-gun-morons) ([archive](https://web.archive.org/web/20261123230110/https://2acops.substack.com/p/youtube-is-run-by-anti-gun-morons)) |
