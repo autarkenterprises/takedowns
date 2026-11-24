@@ -1034,3 +1034,15 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: YouTube removed a Springfield Kuna malfunction-analysis video after initially marking it advertiser-safe, citing content that facilitates the sale of regulated goods. Silvey said the video sold nothing, named no sponsors, and used snap caps to show how to avoid inducing a malfunction; the appeal was denied within about two hours. He republished the video on Substack rather than re-upload it. Ordinary lawful review/safety content; no manufacturing tutorials, threats, or illegal sales.
    Sources: https://2acops.substack.com/p/youtube-is-run-by-anti-gun-morons
             archive: https://web.archive.org/web/20261123230110/https://2acops.substack.com/p/youtube-is-run-by-anti-gun-morons
+
+## Cloud Agent findings (2026-11-24)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+102. RackNLoad (Neil Wragg)
+   Audience: ~72K YouTube subs; 32M+ views; 1,500+ videos; UK independent review channel since 2010
+   When: ~2019 (IWA; ~9–10 years after 2010 launch; reported Oct 2026)
+   Platform: YouTube
+   What: YouTube issued two strikes, then a third just before Wragg flew to the IWA trade show, deleting the ~9–10-year RackNLoad review channel. A contact at the show reached YouTube directly and the channel was restored the next morning with videos and subscribers intact, but analytics wiped to zero; it took about a year to rebuild momentum. Ordinary airgun, firearm, and shotgun reviews in a controlled environment; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://airgun-world.com/meet-the-guest-editors/neil-wragg-racknload-interview/
+            archive: https://web.archive.org/web/20261017132327/https://airgun-world.com/meet-the-guest-editors/neil-wragg-racknload-interview/
+            https://guntradeinsider.com/racknload-neil-wragg-reviewer-trade/
+            archive: https://web.archive.org/web/20261124214000/https://guntradeinsider.com/racknload-neil-wragg-reviewer-trade/
