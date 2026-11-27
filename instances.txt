@@ -1063,3 +1063,13 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: Facebook terminated the original Owen Guns business page after 13 years even though the licensed dealer said it had kept to Community Standards, including Meta's brick-and-mortar exception for advertising firearms. Repeated appeals received no explanation. No manufacturing tutorials, threats, or illegal sales.
    Sources: https://owenguns.com/blogs/news/welcome-back
             archive: https://web.archive.org/web/20240424153108/https://owenguns.com/blogs/news/welcome-back
+
+## Cloud Agent findings (2026-11-27)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+105. Duke's Sport Shop
+   Audience: Licensed New Castle, Pennsylvania FFL since 1976; Lawrence County's largest firearms dealer; Class III shop with e-commerce and YouTube
+   When: Mar 11, 2023 (reported; after a year-long enforcement battle)
+   Platform: Facebook/Meta
+   What: Facebook deleted the licensed brick-and-mortar dealer's brand page after a year-long battle even though Duke's said Meta's own rules allow FFL dealers to post about firearm sales and that all of its posts were within the guidelines. The shop launched a replacement page to start over. No manufacturing tutorials, threats, or illegal sales.
+   Sources: https://dukessportshop.com/facebook-terminated-our-facebook-page-click-here-to-join-the-offical-new-one/
+            archive: https://web.archive.org/web/20230311130041/https://dukessportshop.com/facebook-terminated-our-facebook-page-click-here-to-join-the-offical-new-one/
