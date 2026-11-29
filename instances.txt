@@ -1092,3 +1092,17 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: Facebook permanently banned Armi e Tiro's historical brand page after automated flags treated ordinary journalism posts as firearms sales. The outlet said it is a news title, not a gun shop, that appeals of individual removals were consistently granted, and that the accumulated false flags still converted a temporary suspension into a definitive ban, wiping more than 51,000 followers. It relaunched as Rivista Armi e Tiro. No manufacturing tutorials, threats, or illegal sales.
    Sources: https://www.armietiro.it/armi-e-tiro-riapre-la-pagina-facebook
             archive: https://web.archive.org/web/20241202133905/https://www.armietiro.it/armi-e-tiro-riapre-la-pagina-facebook
+
+## Cloud Agent findings (2026-11-29)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+108. Aero Precision
+   Audience: Major U.S. AR-15 manufacturer; original Instagram ~300K+ followers; replacement page ~40K shortly after deletion
+   When: Feb 2022 (Instagram deletion); Jul 2023 (repeat takedown, then restore with recommendation block)
+   Platform: Instagram/Meta
+   What: Instagram deleted Aero Precision's official brand page of more than 300,000 followers in February 2022. Recoil reported the removal of the popular firearms-manufacturer Instagram; the company launched a replacement @aeroprecision handle that had just under 40,000 followers shortly after. In July 2023 the official account said it was taken down again on a Friday, then restored, but Meta would not promote its content or recommend the account to non-followers. Ordinary manufacturer brand/product posts of lawful AR components and firearms; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.recoilweb.com/censorship-and-antifragility-aero-precision-172834.html
+            archive: https://web.archive.org/web/20220310092438/https://www.recoilweb.com/censorship-and-antifragility-aero-precision-172834.html
+            https://www.reddit.com/r/ar15/comments/skgjks/instagram_has_deleted_aero_precisions_instagram/
+            archive: https://web.archive.org/web/20220120180802/https://www.reddit.com/r/ar15/comments/skgjks/instagram_has_deleted_aero_precisions_instagram/
+            https://www.reddit.com/r/AeroPrecision/comments/158bf46/did_the_ap_instagram_page_get_nuked/
+            archive: https://web.archive.org/web/20230724140025/https://www.reddit.com/r/AeroPrecision/comments/158bf46/did_the_ap_instagram_page_get_nuked/
