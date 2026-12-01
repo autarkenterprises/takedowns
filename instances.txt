@@ -1106,3 +1106,25 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20220120180802/https://www.reddit.com/r/ar15/comments/skgjks/instagram_has_deleted_aero_precisions_instagram/
             https://www.reddit.com/r/AeroPrecision/comments/158bf46/did_the_ap_instagram_page_get_nuked/
             archive: https://web.archive.org/web/20230724140025/https://www.reddit.com/r/AeroPrecision/comments/158bf46/did_the_ap_instagram_page_get_nuked/
+
+## Cloud Agent findings (2026-12-01)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+109. Mundilar Airguns
+   Audience: Portuguese sports-shooting / airgun retailer (20+ years); Facebook page had 15,000+ followers
+   When: Feb 2025 (posted Feb 6, 2025)
+   Platform: Facebook/Meta
+   What: Facebook unexpectedly suspended Mundilar's official brand page without prior warning, wiping years of sports-shooting photos, videos, news, and community posts plus more than 15,000 followers. The airgun retailer launched a replacement Facebook page to keep sharing ordinary shooting-sports content. No manufacturing tutorials, threats, or illegal sales.
+   Sources: https://blog.mundilar.net/en/2025/02/new-page-same-passion-join-us-2/
+            archive: https://web.archive.org/web/20250428124344/https://blog.mundilar.net/en/2025/02/new-page-same-passion-join-us-2/
+
+## Cloud Agent findings (2026-12-01)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+110. Capandball (Balázs Németh)
+   Audience: ~280K YouTube subs at the time of the strikes; 15-year historical-firearms channel (later ~298K)
+   When: Mar 2026 (second strike posted Mar 18; two-week upload freeze into early April)
+   Platform: YouTube
+   What: YouTube issued a second Community Guidelines strike and a two-week upload freeze after removing a historical French M1842 smoothbore-musket video; a further video was then pulled, putting the channel one strike from deletion. Németh said he does not sell guns on YouTube, that the musket video did not even show paper-cartridge making, and that all appeals were rejected. A Forgotten Weapons contact told him the strikes likely involved a licensed-dealer trademark/link plus historical reloading footage; he blurred dealer marks, cut ~25 historical-reloading videos, and kept the ~280K-subscriber channel. No manufacturing tutorials, threats, or illegal sales.
+   Sources: https://youtu.be/VhS_Apv1zek
+            archive: https://web.archive.org/web/20261201003456/https://www.youtube.com/watch?v=VhS_Apv1zek&feature=youtu.be
+            https://surplused.com/index.php/2026/04/03/channel-update-what-happened-to-capandball-whats-changing/
+            archive: https://web.archive.org/web/20260413022847/https://surplused.com/index.php/2026/04/03/channel-update-what-happened-to-capandball-whats-changing/
