@@ -1159,3 +1159,20 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20261206193737/https://forum.cartridgecollectors.org/t/instagram-page-cartridgegram-banned-for-having-historical-information-articles-about-cartridges/70261
             https://www.forgottenweapons.com/researcher-profile-cartridge_gram/
             archive: https://web.archive.org/web/20190824114808/https://www.forgottenweapons.com/researcher-profile-cartridge_gram/
+
+## Cloud Agent findings (2026-12-08)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+114. D'Boss Firearms (David Dorsey)
+   Audience: Licensed Oshkosh, WI FFL; ~20K Facebook followers on the suspended main page; YouTube later ~325K subs (100K+ at the March 2025 interview)
+   When: Jan–Mar 2025 (reported Mar 6, 2025)
+   Platform: Facebook/Meta
+   What: Facebook retroactively flagged year-and-a-half-old posts on the licensed brick-and-mortar dealer's main page (~20K followers) and suspended the account, leaving D'Boss in Facebook jail and on much smaller backup pages. Instagram's dashboard also told the shop it would not promote its Reels/shorts to non-followers. Owner David Dorsey said Meta would not identify the offending posts. Ordinary FFL unboxing, inventory, and shop-brand content; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.tacticalpay.com/dboss/
+            archive: https://web.archive.org/web/20250323041443/https://www.tacticalpay.com/dboss/
+115. MagPod (Shane Keng)
+   Audience: Firearms-accessory brand Instagram with more than 93,000 followers
+   When: Jan 2024 (posted Jan 9, 2024)
+   Platform: Instagram/Meta
+   What: Instagram flagged MagPod's ordinary prone-support product posts, then suspended the official brand account of more than 93,000 followers. President Shane Keng said the posts did not sell firearms and only showed MagPod used as a bipod alternative, and that the appeals process was opaque. Ordinary accessory brand/product posts; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.linkedin.com/posts/shane-keng-2596b65_instagram-firstamendment-2ndamendment-activity-7150369797896081408-jR8W
+            archive: https://web.archive.org/web/20261208005540/https://www.linkedin.com/posts/shane-keng-2596b65_instagram-firstamendment-2ndamendment-activity-7150369797896081408-jR8W
