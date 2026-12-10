@@ -1188,3 +1188,15 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20250916072143/https://www.acme-firearms.com/acme-firearms-television-august-2025/
             https://www.acme-firearms.com/television/
             archive: https://web.archive.org/web/20250916075257/https://www.acme-firearms.com/television/
+
+## Cloud Agent findings (2026-12-10)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+117. American Gun Chic (Brickell Clark)
+   Audience: ~87.5K YouTube subs (Nov 2024); women's self-defense and firearms-review channel (since 2015)
+   When: Jun–Sep 2026 (reported Jun 22 and Sep 15, 2026)
+   Platform: YouTube
+   What: YouTube deleted multiple ordinary videos, including a hunting-rifles session with Military Arms Channel's Tim Harmsen, a hog-hunt video, and a Part 2 women's training video from a Sportsman's Guide tour, claiming they promoted gun sales. Clark said the videos had no sales links or selling, that appeals were auto-denied, and that she had stopped counting how many videos were being removed. No manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.patreon.com/AmericanGunChic/posts/youtube-is-my-161778723
+            archive: https://web.archive.org/web/20261210015317/https://www.patreon.com/AmericanGunChic/posts/youtube-is-my-161778723
+            https://www.patreon.com/AmericanGunChic/posts/video-youtube-of-169659096
+            archive: https://web.archive.org/web/20261210015339/https://www.patreon.com/AmericanGunChic/posts/video-youtube-of-169659096
