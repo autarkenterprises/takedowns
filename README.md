@@ -515,3 +515,19 @@ Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; pr
 | # | Who | Audience | When | Platform | What happened |
 |---|-----|----------|------|----------|---------------|
 | 117 | **American Gun Chic (Brickell Clark)** | ~87.5K YouTube subs (Nov 2024); women's self-defense and firearms-review channel (since 2015) | Jun–Sep 2026 (reported Jun 22 and Sep 15, 2026) | YouTube | YouTube deleted multiple ordinary videos, including a hunting-rifles session with Military Arms Channel's Tim Harmsen, a hog-hunt video, and a Part 2 women's training video from a Sportsman's Guide tour, claiming they promoted gun sales. Clark said the videos had no sales links or selling, that appeals were auto-denied, and that she had stopped counting how many videos were being removed. No manufacturing tutorials, threats, or illegal sales. [patreon.com](https://www.patreon.com/AmericanGunChic/posts/youtube-is-my-161778723) ([archive](https://web.archive.org/web/20261210015317/https://www.patreon.com/AmericanGunChic/posts/youtube-is-my-161778723)) · [patreon.com](https://www.patreon.com/AmericanGunChic/posts/video-youtube-of-169659096) ([archive](https://web.archive.org/web/20261210015339/https://www.patreon.com/AmericanGunChic/posts/video-youtube-of-169659096)) |
+
+## Cloud Agent findings (2026-12-12)
+
+Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; prior batches unchanged).
+
+| # | Who | Audience | When | Platform | What happened |
+|---|-----|----------|------|----------|---------------|
+| 118 | **Real Guns** | 2,000,000+ Facebook followers and likes | Sep 2024 (first-party post archived Sep 20, 2024) | Facebook/Meta | Facebook suspended the Real Guns firearms-publication page after months of deleting firearm-article photos, then ignoring appeals on two posts Meta accused of offering firearms for sale. The outlet said the posts were not sales listings and that the 2-million-follower page existed to keep positive firearm information in public view. Ordinary lawful gun-publication photos; no manufacturing tutorials, threats, or illegal sales. [realguns.com](https://realguns.com/bye-bye-facebook/) ([archive](https://web.archive.org/web/20240920173808/https://realguns.com/bye-bye-facebook/)) |
+
+## Cloud Agent findings (2026-12-12)
+
+Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; prior batches unchanged).
+
+| # | Who | Audience | When | Platform | What happened |
+|---|-----|----------|------|----------|---------------|
+| 119 | **Johnny Q** | ~3.3–3.5M TikTok followers at the permanent ban; later ~3.09M YouTube subs | ~2023–2024 (permanent TikTok ban reported by Jul 2024; recounted Mar–Jun 2026) | TikTok | TikTok repeatedly banned then permanently removed Johnny Q's account after it grew to about 3.3–3.5 million followers while he posted ordinary gun-review content. In a March 2026 Gun Owners of America podcast he said the account was banned seven or eight times as he put out gun content, which forced him onto YouTube Shorts; a 2024 livestream said TikTok 'does not like the pew pew.' He later said TikTok never gave a reason. Ordinary lawful reviews; no manufacturing tutorials, threats, or illegal sales. [stateofthe2nd.com](https://stateofthe2nd.com/episode/how-he-took-a-non-gun-audience-to-guns-ft-johnny-q) ([archive](https://web.archive.org/web/20260517063530/https://stateofthe2nd.com/episode/how-he-took-a-non-gun-audience-to-guns-ft-johnny-q)) · [overshot.io](https://overshot.io/video/7655143230878666014) ([archive](https://web.archive.org/web/20261212044245/https://overshot.io/video/7655143230878666014)) · [youtu.be](https://youtu.be/4oZYjXU6Cd4) ([archive](https://web.archive.org/web/20261212044308/https://www.youtube.com/watch?v=4oZYjXU6Cd4&feature=youtu.be)) |
