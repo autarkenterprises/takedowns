@@ -1224,3 +1224,17 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20261212044245/https://overshot.io/video/7655143230878666014
             https://youtu.be/4oZYjXU6Cd4
             archive: https://web.archive.org/web/20261212044308/https://www.youtube.com/watch?v=4oZYjXU6Cd4&feature=youtu.be
+
+## Cloud Agent findings (2026-12-13)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+120. Arrowhead Tactical Apparel (Alexander Spanopoulos)
+   Audience: Concealed-carry clothing brand; Instagram/Facebook were primary sales drivers for a booming product community
+   When: Oct 20, 2020 (still down as of Jan 2021 reporting)
+   Platform: Instagram/Facebook/Meta
+   What: Meta disabled Arrowhead's customer-facing Instagram page midday on October 20, 2020 with no warning, then disabled Ad Manager and, within about an hour, suspended the entire Facebook brand page. Founder Alexander Spanopoulos said the company had never had a post flagged, sells clothing rather than firearms, and that ordinary product posts highlighting concealed-carry joggers and gym shorts cut the brand off from its followers. Recoil reported inventory piled up for a week with only a 'suspected of violating Facebook policy' notice; restoring Business Manager later still left the pages empty. No manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.recoilweb.com/encroaching-censorship-arrowhead-tactical-163543.html
+            archive: https://web.archive.org/web/20201108224612/https://www.recoilweb.com/encroaching-censorship-arrowhead-tactical-163543.html
+            https://www.thetruthaboutguns.com/arrowhead-tactical-apparel-deplatformed-by-facebook-and-instagram/
+            archive: https://web.archive.org/web/20210122211510/https://www.thetruthaboutguns.com/arrowhead-tactical-apparel-deplatformed-by-facebook-and-instagram/
+            https://www.gunsandammo.com/editorial/big-tech-attacks-the-2nd-amendment/386695
+            archive: https://web.archive.org/web/20201209162313/https://www.gunsandammo.com/editorial/big-tech-attacks-the-2nd-amendment/386695
