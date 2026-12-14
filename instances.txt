@@ -1238,3 +1238,15 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20210122211510/https://www.thetruthaboutguns.com/arrowhead-tactical-apparel-deplatformed-by-facebook-and-instagram/
             https://www.gunsandammo.com/editorial/big-tech-attacks-the-2nd-amendment/386695
             archive: https://web.archive.org/web/20201209162313/https://www.gunsandammo.com/editorial/big-tech-attacks-the-2nd-amendment/386695
+
+## Cloud Agent findings (2026-12-14)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+121. Jerry's Outdoor Sports (Tim Holt)
+   Audience: Licensed Grand Junction, CO FFL; 36-year family gun shop; Facebook page had 10,000+ followers
+   When: 2024 (reported May–Oct 2024)
+   Platform: Facebook/Meta
+   What: Facebook permanently removed Jerry's Outdoor Sports' brick-and-mortar business page after repeatedly flagging ordinary firearms posts the owner said followed Meta's licensed-dealer policy. The page had been built up over years with more than 10,000 followers. In a May 2024 interview, staff said Facebook was 'dead' as their largest following until it 'just shut off,' including in-store primer stock notices from a legitimate brick-and-mortar location. No manufacturing tutorials, threats, or illegal sales.
+   Sources: https://rockymountainvoice.com/2024/10/31/prop-kk-is-a-6-5-tax-on-gun-owners-firearm-retailers-that-with-local-tax-is-more-like-30/
+            archive: https://web.archive.org/web/20250905131904/https://rockymountainvoice.com/2024/10/31/prop-kk-is-a-6-5-tax-on-gun-owners-firearm-retailers-that-with-local-tax-is-more-like-30/
+            https://www.tacticalpay.com/jerryoutdoorsports/
+            archive: https://web.archive.org/web/20240603124520/https://www.tacticalpay.com/jerryoutdoorsports/
