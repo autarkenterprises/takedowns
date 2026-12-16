@@ -1272,3 +1272,13 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: YouTube removed more than 15 ordinary firearms-training and product-review videos over a couple of months, citing Community Standards violations. Gonzales said every appeal and request for timestamps or a specific explanation went unanswered, so he stopped uploading new videos to YouTube and moved future uploads exclusively to Patreon. The library is concealed-carry instruction and gear reviews (for example a SIG P226 Legion review), not manufacturing tutorials, threats, or illegal sales.
    Sources: https://www.linkedin.com/posts/jefflgonzales_contentcreators-youtubeissues-creatorrights-activity-7401399834005696512-kiiD
             archive: https://web.archive.org/web/20261216052100/https://www.linkedin.com/posts/jefflgonzales_contentcreators-youtubeissues-creatorrights-activity-7401399834005696512-kiiD
+
+## Cloud Agent findings (2026-12-16)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+124. Reno May
+   Audience: ~285K YouTube subs; 91M+ views; California firearms-law education channel
+   When: May 2021
+   Platform: YouTube
+   What: YouTube removed Reno May from the Partner Program after reviewing the channel and saying it was not in line with policies because it was related to firearms. Recoil interviewed May the day after the email: he said there were no specifics, no way to reach a human, and that his videos explain California legal text on the lawful path to gun ownership (for example 'How to buy a gun in California in 2020') rather than selling guns. No manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.recoilweb.com/reno-may-demonetized-for-aiding-neighbors-167210.html
+            archive: https://web.archive.org/web/20210522002645/https://www.recoilweb.com/reno-may-demonetized-for-aiding-neighbors-167210.html
