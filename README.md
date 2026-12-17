@@ -571,3 +571,11 @@ Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; pr
 | # | Who | Audience | When | Platform | What happened |
 |---|-----|----------|------|----------|---------------|
 | 124 | **Reno May** | ~285K YouTube subs; 91M+ views; California firearms-law education channel | May 2021 | YouTube | YouTube removed Reno May from the Partner Program after reviewing the channel and saying it was not in line with policies because it was related to firearms. Recoil interviewed May the day after the email: he said there were no specifics, no way to reach a human, and that his videos explain California legal text on the lawful path to gun ownership (for example 'How to buy a gun in California in 2020') rather than selling guns. No manufacturing tutorials, threats, or illegal sales. [recoilweb.com](https://www.recoilweb.com/reno-may-demonetized-for-aiding-neighbors-167210.html) ([archive](https://web.archive.org/web/20210522002645/https://www.recoilweb.com/reno-may-demonetized-for-aiding-neighbors-167210.html)) |
+
+## Cloud Agent findings (2026-12-17)
+
+Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; prior batches unchanged).
+
+| # | Who | Audience | When | Platform | What happened |
+|---|-----|----------|------|----------|---------------|
+| 125 | **Alpha Dog Firearms (Matt Boggs)** | Licensed Tempe, AZ FFL; ~60K Facebook followers on the shut-down main page | Pre-June 2024 (reported Jun 13, 2024) | Facebook/Meta | Facebook shut down Alpha Dog Firearms' main brand page of about 60,000 followers. Founder Matt Boggs said the licensed brick-and-mortar gun store's page was removed because they are a gun store, and the shop later stood up a backup page. Ordinary FFL shop-brand content; no manufacturing tutorials, threats, or illegal sales. [tacticalpay.com](https://www.tacticalpay.com/alphadogfirarms/) ([archive](https://web.archive.org/web/20240613163224/https://www.tacticalpay.com/alphadogfirarms/)) |
