@@ -1292,3 +1292,15 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: Facebook shut down Alpha Dog Firearms' main brand page of about 60,000 followers. Founder Matt Boggs said the licensed brick-and-mortar gun store's page was removed because they are a gun store, and the shop later stood up a backup page. Ordinary FFL shop-brand content; no manufacturing tutorials, threats, or illegal sales.
    Sources: https://www.tacticalpay.com/alphadogfirarms/
             archive: https://web.archive.org/web/20240613163224/https://www.tacticalpay.com/alphadogfirarms/
+
+## Cloud Agent findings (2026-12-20)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+126. British Forces Broadcasting Service (BFBS)
+   Audience: UK military charity/broadcaster; ~119K TikTok followers on @forcesnews
+   When: Jul 2025 (reinstated; later campaign-period ban also reported)
+   Platform: TikTok
+   What: TikTok banned BFBS's account for apparently promoting firearms and violent content. BFBS broadcasting director Adam Waters said it is hard to cover the UK armed forces without occasionally showing troops holding a rifle, that BFBS does not feature violent content or glorify warfare, and that the account was later reinstated. Agency Dark Horse independently reported that BFBS's TikTok account was banned for military-related content during a paid-social campaign and then restored. Ordinary lawful military/service coverage with rifles in frame; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.linkedin.com/posts/adam-waters-21499b32_tiktok-has-banned-bfbs-for-apparently-promoting-activity-7346841351621165056-O9ke
+            archive: https://web.archive.org/web/20261220162837/https://www.linkedin.com/posts/adam-waters-21499b32_tiktok-has-banned-bfbs-for-apparently-promoting-activity-7346841351621165056-O9ke
+            https://darkhorse.co/case-studies/british-forces-broadcasting-service/
+            archive: https://web.archive.org/web/20261028173602/https://darkhorse.co/case-studies/british-forces-broadcasting-service/
