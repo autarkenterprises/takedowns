@@ -1323,3 +1323,20 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: Facebook unpublished Popular Airsoft's brand page on February 20, 2024 after escalating restrictions and unanswered appeals on ordinary airsoft-news posts, including a post about a power station for outdoor use that Meta treated as a Community Standards violation. The outlet said appeals sat unanswered for over a month and later abandoned its Instagram page after that account was suspended. Ordinary lawful airsoft brand-page content; no manufacturing tutorials, threats, or illegal sales.
    Sources: https://www.popularairsoft.com/facebook-unfairly-unpublished-our-popular-airsoft-page-pushing-us-use-bluesky-more
             archive: https://web.archive.org/web/20240415181113/https://www.popularairsoft.com/facebook-unfairly-unpublished-our-popular-airsoft-page-pushing-us-use-bluesky-more
+
+## Cloud Agent findings (2026-12-22)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+129. SPARTANAT
+   Audience: ~71K Facebook followers; German-language tactical/military gear-review magazine
+   When: Aug 2026
+   Platform: Facebook/Instagram/Meta
+   What: Meta's automated moderation banned SPARTANAT's Facebook and Instagram pages and accounts for alleged Community Standards violations. The tactical gear-review magazine said the AI flagged ordinary images of knives, explosions, or firearms; pages were later partially restored but remain at risk of further bans. Ordinary lawful brand-page reviews; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://spartanat.com/en/wir-wurden-gesperrt
+            archive: https://web.archive.org/web/20261222182734/https://spartanat.com/en/wir-wurden-gesperrt
+130. Barnes Bullets
+   Audience: Major ammunition manufacturer; ~36K Instagram followers; ~36K Facebook likes
+   When: Jan 2026
+   Platform: YouTube
+   What: YouTube took down Barnes Bullets' official channel after a TrueData Ballistics calculator app tutorial video. The Utah ammunition maker posted on Jan 3, 2026 that it had been notified Friday morning and was working to get the page reinstated. The video explained how to set up a Doppler-verified hunting/shooting ballistic app, not how to manufacture ammunition. Ordinary lawful brand education; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.linkedin.com/posts/barnes-bullets-llc_straighttojail-pro2a-censorship-activity-7413347029646491648-9Z5I
+            archive: https://web.archive.org/web/20261222182806/https://www.linkedin.com/posts/barnes-bullets-llc_straighttojail-pro2a-censorship-activity-7413347029646491648-9Z5I
