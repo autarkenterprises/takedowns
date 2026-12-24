@@ -1367,3 +1367,26 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20240211203427/https://www.theepochtimes.com/tech/facebook-bans-second-amendment-group-for-unknown-reason-3686172
             https://www.washingtonexaminer.com/news/299382/facebook-bans-popular-second-amendment-page-without-explanation/
             archive: https://web.archive.org/web/20241024121658/https://www.washingtonexaminer.com/news/299382/facebook-bans-popular-second-amendment-page-without-explanation/
+
+## Cloud Agent findings (2026-12-24)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+133. RD Reynolds Outdoors (Randall Reynolds)
+   Audience: ~26.3K YouTube subs; ~1,700 videos; 23M+ views; South Carolina hunting/shotgun channel since 2011
+   When: Sep–Dec 2026 (episodes posted Oct 7 and Dec 11, 2026)
+   Platform: YouTube
+   What: YouTube repeatedly issued Community Guidelines strikes and upload/live-stream suspensions against the hunting channel, which the host called YouTube jail. In an Oct 7, 2026 return episode he said he had been locked out about three weeks, was very close to losing the channel, and received a strike for alleged soliciting of sales on a video he had already deleted (with no appeal because the video was gone). In a Dec 11, 2026 return episode he said November strikes labeled ordinary sponsorship mentions as facilitating sales of ammo, then stacked 7-day and 14-day upload/live bans even as earlier strikes expired. Ordinary hunting, shotgun, and outdoor-sponsorship content; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://rss.com/podcasts/rd-reynolds-outdoors/3213398/
+            archive: https://web.archive.org/web/20261224180214/https://rss.com/podcasts/rd-reynolds-outdoors/3213398/
+            https://podcasters.spotify.com/pod/show/rd-reynolds-outdoors/episodes/138-YEAH-BABY--WERE-BREAKING-OUT-RD-Reynolds-Outdoors-is-going-LIVE-e3u00kv
+            archive: https://web.archive.org/web/20261224180243/https://open.spotify.com/episode/1Aqg8tm6MIwxruPCKABXnC
+            https://tubeai.app/youtube/channels/rdreynoldsoutdoors
+            archive: https://web.archive.org/web/20261224180347/https://tubeai.app/youtube/channels/rdreynoldsoutdoors
+134. Guns Podcast US (Brent Wheat)
+   Audience: Independent firearms podcast hosted by the former GUNS Magazine editor; GUNS Magazine Facebook page (thousands of followers) hit in the same wave
+   When: Nov 2025 (YouTube strikes); Mar 24, 2026 (Facebook recommendation block)
+   Platform: YouTube; Facebook/Meta
+   What: YouTube issued Community Guidelines strikes against Guns Podcast US on older, previously compliant videos, including a historical review of a Single Action Army revolver, under retroactive firearms-policy enforcement the host called digital terrorism. Separately, in March 2026 Facebook flagged the Guns Podcast US page as not being recommended despite meeting Community Standards, blocking discovery to non-followers. Ordinary lawful gun-podcast and historical-review content; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://gunsmagazine.com/podcast/digital-terrorism-the-war-on-gun-content-310/
+            archive: https://web.archive.org/web/20251121205554/https://gunsmagazine.com/podcast/digital-terrorism-the-war-on-gun-content-310/
+            https://www.gunspodcast.us/p/facebooks-quiet-new-war-on-gun-content
+            archive: https://web.archive.org/web/20261224180419/https://www.gunspodcast.us/p/facebooks-quiet-new-war-on-gun-content
