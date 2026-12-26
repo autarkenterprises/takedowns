@@ -1412,3 +1412,13 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20261225180253/https://www.youtube.com/watch?v=o6zxIDiGlZE&feature=youtu.be
             https://www.christianwarriortraining.com/p/24-million-in-free-tr-here-is-what
             archive: https://web.archive.org/web/20260416135413/https://www.christianwarriortraining.com/p/24-million-in-free-tr-here-is-what
+
+## Cloud Agent findings (2026-12-26)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+137. Julie Golob
+   Audience: IPSC World Champion with 50+ world and national titles; ~42K Instagram and ~140K Facebook followers (Oct 2023)
+   When: Mar 2017 (USPSA highlight demonetized; Instagram promotion denied and organic reach collapsed)
+   Platform: YouTube; Instagram/Meta
+   What: YouTube marked Golob's September 2016 USPSA Revolver Nationals highlight reel (8,800+ views) as not advertiser-friendly even though it was ordinary competitive-shooting footage, not an AR-15 video. Instagram solicited then denied a paid promotion of a shooting-sports photo that showed no guns, after which organic reach on that photo collapsed (about 985 impressions versus about 9,825 on the screenshot of the denial). Ordinary sport-shooting content; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.juliegolob.com/keep-your-money-you-dont-matter
+            archive: https://web.archive.org/web/20170328015811/http://www.juliegolob.com/keep-your-money-you-dont-matter
