@@ -1422,3 +1422,15 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: YouTube marked Golob's September 2016 USPSA Revolver Nationals highlight reel (8,800+ views) as not advertiser-friendly even though it was ordinary competitive-shooting footage, not an AR-15 video. Instagram solicited then denied a paid promotion of a shooting-sports photo that showed no guns, after which organic reach on that photo collapsed (about 985 impressions versus about 9,825 on the screenshot of the denial). Ordinary sport-shooting content; no manufacturing tutorials, threats, or illegal sales.
    Sources: https://www.juliegolob.com/keep-your-money-you-dont-matter
             archive: https://web.archive.org/web/20170328015811/http://www.juliegolob.com/keep-your-money-you-dont-matter
+
+## Cloud Agent findings (2026-12-27)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+138. Jim Chapman (American Airgun Hunter)
+   Audience: Long-running airgun-hunting channel (later ~71K YouTube subs; 20M+ views); outdoor writer for Outdoor Life, Airgun World, and American Airgunner
+   When: Feb 2018
+   Platform: YouTube
+   What: During YouTube's February 2018 airgun-channel purge after Parkland, Chapman received a Community Guidelines strike and age restrictions on ordinary airgun-hunting videos. Hard Air Magazine reported he took the American Airgun Hunter channel private and began looking for alternative hosts if the apparent hunting-video ban did not change. In a March 4, 2018 post he said the strike was later removed on appeal and age restrictions lifted from most videos, noting that age-gating meant viewers had to sign in and traffic dropped. Ordinary lawful airgun hunting and review content; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://hardairmagazine.com/news/jim-chapman-makes-youtube-channel-private/
+            archive: https://web.archive.org/web/20221206094856/https://hardairmagazine.com/news/jim-chapman-makes-youtube-channel-private/
+            https://www.airgunsofarizona.com/hunting/2018/03/2408/
+            archive: https://web.archive.org/web/20180314102602/http://www.airgunsofarizona.com:80/hunting/2018/03/2408/
