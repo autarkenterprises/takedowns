@@ -1434,3 +1434,13 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20221206094856/https://hardairmagazine.com/news/jim-chapman-makes-youtube-channel-private/
             https://www.airgunsofarizona.com/hunting/2018/03/2408/
             archive: https://web.archive.org/web/20180314102602/http://www.airgunsofarizona.com:80/hunting/2018/03/2408/
+
+## Cloud Agent findings (2026-12-28)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+139. Tactical Rifleman (Karl Erickson)
+   Audience: ~956K YouTube subs; retired U.S. Army Special Forces firearms-training channel
+   When: Nov 2025
+   Platform: YouTube
+   What: YouTube put the channel one Community Guidelines strike from deletion of all ~956,000 subscribers and the full video library. Host Karl Erickson said the channel could not post for three months and moved new uploads to Rumble. Ordinary lawful firearms training and review content; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://www.patreon.com/TacticalRifleman/posts/youtube-sucks-144130020
+            archive: https://web.archive.org/web/20261228214844/https://www.patreon.com/TacticalRifleman/posts/youtube-sucks-144130020
