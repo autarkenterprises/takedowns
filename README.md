@@ -663,3 +663,11 @@ Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; pr
 | # | Who | Audience | When | Platform | What happened |
 |---|-----|----------|------|----------|---------------|
 | 139 | **Tactical Rifleman (Karl Erickson)** | ~956K YouTube subs; retired U.S. Army Special Forces firearms-training channel | Nov 2025 | YouTube | YouTube put the channel one Community Guidelines strike from deletion of all ~956,000 subscribers and the full video library. Host Karl Erickson said the channel could not post for three months and moved new uploads to Rumble. Ordinary lawful firearms training and review content; no manufacturing tutorials, threats, or illegal sales. [patreon.com](https://www.patreon.com/TacticalRifleman/posts/youtube-sucks-144130020) ([archive](https://web.archive.org/web/20261228214844/https://www.patreon.com/TacticalRifleman/posts/youtube-sucks-144130020)) |
+
+## Cloud Agent findings (2026-12-29)
+
+Validated discoveries appended by the Cursor Cloud Agent (same inclusion bar; prior batches unchanged).
+
+| # | Who | Audience | When | Platform | What happened |
+|---|-----|----------|------|----------|---------------|
+| 140 | **Armurerie Auxerre** | Licensed French gun shop (Auxerre); YouTube channel ~10 years old with 23M+ views at termination | Feb 2018 | YouTube | YouTube permanently terminated Armurerie Auxerre's long-running product-demo channel overnight on 23–24 February 2018 after reports that videos did not follow YouTube rules. Staff said they could not reach a human at YouTube. Many other airgun channels in the same Parkland-era wave were later restored; the shop said its non-monetized channel was not reinstated, so it moved ordinary test videos (including a CZ Shadow 2 9mm demo) to Vimeo (site-only) and Rutube and recreated a backup channel. Ordinary lawful product-demo and range-test content; no manufacturing tutorials, threats, or illegal sales. [armurerie-le-blog.fr](https://www.armurerie-le-blog.fr/notre-chaine-tube-ete-supprimee-par-youtube-sans-raison-valable/) ([archive](https://web.archive.org/web/20181203013141/http://www.armurerie-le-blog.fr:80/notre-chaine-tube-ete-supprimee-par-youtube-sans-raison-valable/)) |
