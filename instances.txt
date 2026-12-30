@@ -1454,3 +1454,17 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
    What: YouTube permanently terminated Armurerie Auxerre's long-running product-demo channel overnight on 23–24 February 2018 after reports that videos did not follow YouTube rules. Staff said they could not reach a human at YouTube. Many other airgun channels in the same Parkland-era wave were later restored; the shop said its non-monetized channel was not reinstated, so it moved ordinary test videos (including a CZ Shadow 2 9mm demo) to Vimeo (site-only) and Rutube and recreated a backup channel. Ordinary lawful product-demo and range-test content; no manufacturing tutorials, threats, or illegal sales.
    Sources: https://www.armurerie-le-blog.fr/notre-chaine-tube-ete-supprimee-par-youtube-sans-raison-valable/
             archive: https://web.archive.org/web/20181203013141/http://www.armurerie-le-blog.fr:80/notre-chaine-tube-ete-supprimee-par-youtube-sans-raison-valable/
+
+## Cloud Agent findings (2026-12-30)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+141. Freelance Duck Hunting (Elliott Snider)
+   Audience: ~48K YouTube subs; 11.5M+ views; 900+ videos; decade of public-land waterfowl hunting content
+   When: Oct 2025–Jul 2026
+   Platform: YouTube
+   What: YouTube pulled a waterfowl-hunting video and issued firearms-policy warnings on Freelance Duck Hunting and the North American Waterfowler channels. Snider said one warning was for a Flight Day Ammo discount code in a video description (the hunt video itself did not mention ammunition); appeals were denied within seconds and he was required to complete YouTube's policy education. He stopped posting on the North American Waterfowler YouTube channel. By July 2026 he said retroactive AI review of the back catalog stacked warnings and strikes over Weatherby shotgun and Flight Day Ammunition mentions, so he pulled podcasts off YouTube to protect both channels. Ordinary lawful hunting and shotgun content; no manufacturing tutorials, threats, or illegal sales.
+   Sources: https://podscan.fm/podcasts/the-north-american-waterfowler/episodes/episode-244-youtube-warnings-waterfowl-social-media-and-what-comes-next
+            archive: https://web.archive.org/web/20261230232559/https://podscan.fm/podcasts/the-north-american-waterfowler/episodes/episode-244-youtube-warnings-waterfowl-social-media-and-what-comes-next
+            https://www.reddit.com/r/PartneredYoutube/comments/1ob5hz4/youtube_firearms_warning/
+            archive: https://web.archive.org/web/20261230232633/https://www.reddit.com/r/PartneredYoutube/comments/1ob5hz4/youtube_firearms_warning/?solution=eaa2ef18b94dd3e2eaa2ef18b94dd3e2&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c3317bbcd0bb2c5d2acd8c2d3641248ef3d2&jsc_orig_r=
+            https://podscan.fm/podcasts/the-north-american-waterfowler/episodes/episode-287-duck-hunting-lessonsand-a-very-strange-night-in-camp
+            archive: https://web.archive.org/web/20261230232723/https://podscan.fm/podcasts/the-north-american-waterfowler/episodes/episode-287-duck-hunting-lessonsand-a-very-strange-night-in-camp
