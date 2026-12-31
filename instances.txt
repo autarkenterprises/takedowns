@@ -1468,3 +1468,19 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20261230232633/https://www.reddit.com/r/PartneredYoutube/comments/1ob5hz4/youtube_firearms_warning/?solution=eaa2ef18b94dd3e2eaa2ef18b94dd3e2&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c3317bbcd0bb2c5d2acd8c2d3641248ef3d2&jsc_orig_r=
             https://podscan.fm/podcasts/the-north-american-waterfowler/episodes/episode-287-duck-hunting-lessonsand-a-very-strange-night-in-camp
             archive: https://web.archive.org/web/20261230232723/https://podscan.fm/podcasts/the-north-american-waterfowler/episodes/episode-287-duck-hunting-lessonsand-a-very-strange-night-in-camp
+
+## Cloud Agent findings (2026-12-31)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+142. Milspec Mojo (Don Majillo)
+   Audience: ~195K–200K YouTube subs; LEO firearms-training and gear-review channel
+   When: May 2026 (reported May 18; later restored / rebuilt)
+   Platform: YouTube
+   What: YouTube terminated the Milspec Mojo channel around May 18, 2026. An Instagram screenshot posted to r/ar15 said the YouTube account had been terminated; commenters said he confirmed it on Instagram. The library was law-enforcement training drills and gear reviews (cold-start drills, red-dot zeroing, monthly gear breakdowns), not manufacturing tutorials, threats, or illegal sales. A follow-up r/ar15 post on May 25 said YouTube had flagged videos then deleted the entire ~200K-subscriber channel and that it was back at a YouTube handle; SIGforum reported a new channel in early June after the deletion.
+   Sources: https://www.reddit.com/r/ar15/comments/1tg8h3t/milspec_mojo_youtube_account_deleted/
+            archive: https://web.archive.org/web/20260520203625/https://www.reddit.com/r/ar15/comments/1tg8h3t/milspec_mojo_youtube_account_deleted/
+            https://www.reddit.com/r/ar15/comments/1tmuuda/milspec_mojo_channel_is_back_up/
+            archive: https://web.archive.org/web/20261231191210/https://www.reddit.com/r/ar15/comments/1tmuuda/deleted_by_user/
+            https://sigforum.com/eve/forums/a/tpc/f/430601935/m/7650039025
+            archive: https://web.archive.org/web/20261231191345/https://sigforum.com/eve/forums/a/tpc/f/430601935/m/7650039025
+            https://www.reddit.com/r/DataHoarder/comments/1tisem5/did_anyone_happen_to_archive_milspec_mojo/
+            archive: https://web.archive.org/web/20260520182646/https://www.reddit.com/r/DataHoarder/comments/1tisem5/did_anyone_happen_to_archive_milspec_mojo/
