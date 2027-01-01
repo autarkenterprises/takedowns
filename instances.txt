@@ -1484,3 +1484,19 @@ Auto-appended after validator + Wayback gates. Numbers continue the catalog.
             archive: https://web.archive.org/web/20261231191345/https://sigforum.com/eve/forums/a/tpc/f/430601935/m/7650039025
             https://www.reddit.com/r/DataHoarder/comments/1tisem5/did_anyone_happen_to_archive_milspec_mojo/
             archive: https://web.archive.org/web/20260520182646/https://www.reddit.com/r/DataHoarder/comments/1tisem5/did_anyone_happen_to_archive_milspec_mojo/
+
+## Cloud Agent findings (2027-01-01)
+Auto-appended after validator + Wayback gates. Numbers continue the catalog.
+143. JP Rifles (JP Enterprises)
+   Audience: ~37.8K YouTube subs; 560 videos; ~6M views; competition-rifle manufacturer channel since 2011
+   When: Late 2025–early 2026 (interview Feb 28, 2026)
+   Platform: YouTube
+   What: YouTube took down about 21 ordinary competition-shooting and product videos overnight, then stacked roughly 175 policy violations in about a week and a half and permanently removed the official JP Rifles channel. Staffer Dustin said appeals, emails, and outreach to YouTube's X account went nowhere; the company moved the library to Odysee and Rumble and is still fighting the termination. Content was IPSC/USPSA/PCC product showcases, Build of the Week rifle demos, and sport-shooting training, not manufacturing tutorials, threats, or illegal sales.
+   Sources: https://youtu.be/5RVQJMp2XgE
+            archive: https://web.archive.org/web/20270101191132/https://www.youtube.com/watch?v=5RVQJMp2XgE&feature=youtu.be
+            https://open.subsub.io/channels/jprifles/view
+            archive: https://web.archive.org/web/20270101191201/https://open.subsub.io/channels/jprifles/view
+            https://odysee.com/@JPRifles:3
+            archive: https://web.archive.org/web/20250118005104/https://odysee.com/@JPRifles:3
+            https://www.jprifles.com/4.6.php
+            archive: https://web.archive.org/web/20070105020242/http://www.jprifles.com:80/4.6.php
